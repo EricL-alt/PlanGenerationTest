@@ -1,0 +1,40 @@
+<svg width="400" height="400" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+  <!-- Outer walls -->
+  <rect x="10" y="10" width="380" height="380" fill="none" stroke="black" stroke-width="8"/>
+  
+  <!-- Living Room -->
+  <rect x="120" y="10" width="270" height="220" fill="white" stroke="black" stroke-width="4"/>
+  <text x="255" y="120" text-anchor="middle" font-family="Arial" font-size="14">Living Room</text>
+  
+  <!-- Kitchen (left side) -->
+  <rect x="10" y="10" width="110" height="110" fill="white" stroke="black" stroke-width="4"/>
+  <text x="65" y="65" text-anchor="middle" font-family="Arial" font-size="12">Kitchen</text>
+  
+  <!-- Bedroom 1 (left bottom) -->
+  <rect x="10" y="120" width="110" height="110" fill="white" stroke="black" stroke-width="4"/>
+  <text x="65" y="175" text-anchor="middle" font-family="Arial" font-size="12">Bedroom</text>
+  
+  <!-- Bathroom (bottom left) -->
+  <rect x="10" y="230" width="180" height="160" fill="white" stroke="black" stroke-width="4"/>
+  <text x="100" y="310" text-anchor="middle" font-family="Arial" font-size="12">Bathroom</text>
+  
+  <!-- Bedroom 2 (bottom right) -->
+  <rect x="190" y="230" width="200" height="160" fill="white" stroke="black" stroke-width="4"/>
+  <text x="290" y="310" text-anchor="middle" font-family="Arial" font-size="12">Bedroom</text>
+  
+  <!-- Door openings -->
+  <!-- Kitchen to Living Room -->
+  <line x1="120" y1="50" x2="120" y2="80" stroke="white" stroke-width="8"/>
+  
+  <!-- Kitchen to Bedroom 1 -->
+  <line x1="50" y1="120" x2="80" y2="120" stroke="white" stroke-width="8"/>
+  
+  <!-- Bedroom 1 to Bathroom -->
+  <line x1="50" y1="230" x2="80" y2="230" stroke="white" stroke-width="8"/>
+  
+  <!-- Living Room to Bathroom -->
+  <line x1="150" y1="230" x2="180" y2="230" stroke="white" stroke-width="8"/>
+  
+  <!-- Living Room to Bedroom 2 -->
+  <line x1="250" y1="230" x2="280" y2="230" stroke="white" stroke-width="8"/>
+</svg>

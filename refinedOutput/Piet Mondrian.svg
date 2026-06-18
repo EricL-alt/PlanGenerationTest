@@ -1,0 +1,36 @@
+<svg viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+  <!-- Outer walls -->
+  <rect x="50" y="50" width="700" height="500" fill="none" stroke="black" stroke-width="8"/>
+  
+  <!-- Interior walls -->
+  <!-- Horizontal walls -->
+  <line x1="50" y1="200" x2="400" y2="200" stroke="black" stroke-width="6"/>
+  <line x1="400" y1="350" x2="750" y2="350" stroke="black" stroke-width="6"/>
+  <line x1="550" y1="200" x2="750" y2="200" stroke="black" stroke-width="6"/>
+  
+  <!-- Vertical walls -->
+  <line x1="400" y1="50" x2="400" y2="350" stroke="black" stroke-width="6"/>
+  <line x1="550" y1="200" x2="550" y2="350" stroke="black" stroke-width="6"/>
+  <line x1="650" y1="350" x2="650" y2="550" stroke="black" stroke-width="6"/>
+  
+  <!-- Door openings -->
+  <!-- Living Room to Kitchen -->
+  <line x1="400" y1="200" x2="400" y2="250" stroke="white" stroke-width="8"/>
+  <!-- Kitchen to Dining Room -->
+  <line x1="550" y1="350" x2="600" y2="350" stroke="white" stroke-width="8"/>
+  <!-- Dining Room to Guest Room -->
+  <line x1="650" y1="450" x2="650" y2="500" stroke="white" stroke-width="8"/>
+  <!-- Bathroom to Closet -->
+  <line x1="450" y1="350" x2="500" y2="350" stroke="white" stroke-width="8"/>
+  
+  <!-- Room labels -->
+  <text x="225" y="125" font-family="Arial" font-size="24" text-anchor="middle">Bedroom</text>
+  <text x="225" y="275" font-family="Arial" font-size="24" text-anchor="middle">Bedroom</text>
+  <text x="225" y="450" font-family="Arial" font-size="24" text-anchor="middle">Bathroom</text>
+  <text x="575" y="125" font-family="Arial" font-size="24" text-anchor="middle">Living Room</text>
+  <text x="475" y="275" font-family="Arial" font-size="24" text-anchor="middle">Kitchen</text>
+  <text x="475" y="450" font-family="Arial" font-size="24" text-anchor="middle">Closet</text>
+  <text x="600" y="450" font-family="Arial" font-size="24" text-anchor="middle">Dining Room</text>
+  <text x="700" y="450" font-family="Arial" font-size="24" text-anchor="middle">Guest Room</text>
+  <text x="125" y="525" font-family="Arial" font-size="24" text-anchor="middle">Laundry Room</text>
+</svg>

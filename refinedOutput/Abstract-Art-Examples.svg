@@ -1,0 +1,62 @@
+<svg viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+  <!-- Outer walls -->
+  <rect x="50" y="50" width="700" height="500" fill="none" stroke="black" stroke-width="6"/>
+  
+  <!-- Living Room -->
+  <rect x="50" y="50" width="300" height="250" fill="none" stroke="black" stroke-width="4"/>
+  <text x="200" y="175" text-anchor="middle" font-family="Arial" font-size="14">Living Room</text>
+  
+  <!-- Bedroom -->
+  <rect x="350" y="50" width="250" height="250" fill="none" stroke="black" stroke-width="4"/>
+  <text x="475" y="175" text-anchor="middle" font-family="Arial" font-size="14">Bedroom</text>
+  
+  <!-- Kitchen -->
+  <rect x="600" y="50" width="150" height="150" fill="none" stroke="black" stroke-width="4"/>
+  <text x="675" y="125" text-anchor="middle" font-family="Arial" font-size="14">Kitchen</text>
+  
+  <!-- Bathroom -->
+  <rect x="600" y="200" width="150" height="100" fill="none" stroke="black" stroke-width="4"/>
+  <text x="675" y="250" text-anchor="middle" font-family="Arial" font-size="14">Bathroom</text>
+  
+  <!-- Closet -->
+  <rect x="50" y="300" width="150" height="150" fill="none" stroke="black" stroke-width="4"/>
+  <text x="125" y="375" text-anchor="middle" font-family="Arial" font-size="14">Closet</text>
+  
+  <!-- Laundry Room -->
+  <rect x="50" y="450" width="150" height="100" fill="none" stroke="black" stroke-width="4"/>
+  <text x="125" y="500" text-anchor="middle" font-family="Arial" font-size="14">Laundry Room</text>
+  
+  <!-- Dining Room -->
+  <rect x="200" y="300" width="200" height="250" fill="none" stroke="black" stroke-width="4"/>
+  <text x="300" y="425" text-anchor="middle" font-family="Arial" font-size="14">Dining Room</text>
+  
+  <!-- Guest Room -->
+  <rect x="400" y="300" width="200" height="250" fill="none" stroke="black" stroke-width="4"/>
+  <text x="500" y="425" text-anchor="middle" font-family="Arial" font-size="14">Guest Room</text>
+  
+  <!-- Hall/Hallway -->
+  <rect x="600" y="300" width="150" height="250" fill="none" stroke="black" stroke-width="4"/>
+  <text x="675" y="425" text-anchor="middle" font-family="Arial" font-size="14">Hall</text>
+  
+  <!-- Door openings -->
+  <!-- Living to Dining -->
+  <line x1="200" y1="300" x2="250" y2="300" stroke="white" stroke-width="8"/>
+  
+  <!-- Bedroom to Hall -->
+  <line x1="600" y1="200" x2="600" y2="250" stroke="white" stroke-width="8"/>
+  
+  <!-- Kitchen to Hall -->
+  <line x1="600" y1="150" x2="600" y2="200" stroke="white" stroke-width="8"/>
+  
+  <!-- Dining to Guest -->
+  <line x1="400" y1="400" x2="400" y2="450" stroke="white" stroke-width="8"/>
+  
+  <!-- Guest to Hall -->
+  <line x1="600" y1="400" x2="600" y2="450" stroke="white" stroke-width="8"/>
+  
+  <!-- Closet to Laundry -->
+  <line x1="125" y1="450" x2="175" y2="450" stroke="white" stroke-width="8"/>
+  
+  <!-- Living to Bedroom corridor -->
+  <line x1="350" y1="175" x2="350" y2="225" stroke="white" stroke-width="8"/>
+</svg>

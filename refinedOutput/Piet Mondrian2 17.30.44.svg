@@ -1,0 +1,24 @@
+
+<svg width="400" height="400" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+  <!-- Outer walls -->
+  <rect x="50" y="50" width="300" height="300" fill="none" stroke="black" stroke-width="4"/>
+  
+  <!-- Interior walls -->
+  <!-- Vertical wall separating bedroom from living/kitchen -->
+  <line x1="200" y1="50" x2="200" y2="250" stroke="black" stroke-width="3"/>
+  
+  <!-- Horizontal wall separating living room from kitchen -->
+  <line x1="200" y1="200" x2="350" y2="200" stroke="black" stroke-width="3"/>
+  
+  <!-- Door openings -->
+  <!-- Bedroom door -->
+  <line x1="200" y1="120" x2="200" y2="160" stroke="white" stroke-width="5"/>
+  
+  <!-- Kitchen door -->
+  <line x1="260" y1="200" x2="290" y2="200" stroke="white" stroke-width="5"/>
+  
+  <!-- Room labels -->
+  <text x="125" y="150" text-anchor="middle" font-family="Arial" font-size="14" fill="black">Bedroom</text>
+  <text x="275" y="150" text-anchor="middle" font-family="Arial" font-size="14" fill="black">Living Room</text>
+  <text x="275" y="275" text-anchor="middle" font-family="Arial" font-size="14" fill="black">Kitchen</text>
+</svg>

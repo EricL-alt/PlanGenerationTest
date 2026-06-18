@@ -1,0 +1,41 @@
+<svg viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+  <!-- Outer walls -->
+  <rect x="50" y="50" width="700" height="700" fill="none" stroke="black" stroke-width="8"/>
+  
+  <!-- Vertical dividing wall -->
+  <line x1="400" y1="50" x2="400" y2="750" stroke="black" stroke-width="6"/>
+  
+  <!-- Horizontal dividing wall -->
+  <line x1="50" y1="400" x2="750" y2="400" stroke="black" stroke-width="6"/>
+  
+  <!-- Bathroom walls -->
+  <line x1="550" y1="400" x2="550" y2="550" stroke="black" stroke-width="6"/>
+  <line x1="550" y1="550" x2="750" y2="550" stroke="black" stroke-width="6"/>
+  
+  <!-- Door openings -->
+  <!-- Bedroom 1 to hallway -->
+  <line x1="50" y1="300" x2="50" y2="350" stroke="white" stroke-width="10"/>
+  
+  <!-- Living Room to hallway -->
+  <line x1="750" y1="300" x2="750" y2="350" stroke="white" stroke-width="10"/>
+  
+  <!-- Kitchen to hallway -->
+  <line x1="300" y1="400" x2="350" y2="400" stroke="white" stroke-width="10"/>
+  
+  <!-- Bedroom 2 to hallway -->
+  <line x1="450" y1="750" x2="500" y2="750" stroke="white" stroke-width="10"/>
+  
+  <!-- Bathroom door -->
+  <line x1="550" y1="450" x2="550" y2="500" stroke="white" stroke-width="10"/>
+  
+  <!-- Closet door -->
+  <line x1="650" y1="550" x2="700" y2="550" stroke="white" stroke-width="10"/>
+  
+  <!-- Room labels -->
+  <text x="225" y="225" font-family="Arial" font-size="24" text-anchor="middle" fill="black">Bedroom 1</text>
+  <text x="575" y="225" font-family="Arial" font-size="24" text-anchor="middle" fill="black">Living Room</text>
+  <text x="225" y="575" font-family="Arial" font-size="24" text-anchor="middle" fill="black">Kitchen</text>
+  <text x="475" y="575" font-family="Arial" font-size="24" text-anchor="middle" fill="black">Bedroom 2</text>
+  <text x="650" y="475" font-family="Arial" font-size="20" text-anchor="middle" fill="black">Bathroom</text>
+  <text x="650" y="650" font-family="Arial" font-size="18" text-anchor="middle" fill="black">Closet</text>
+</svg>
